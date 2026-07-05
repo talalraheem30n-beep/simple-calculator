@@ -2,25 +2,29 @@
 
 # 🧮 Simple Calculator
 
-*A clean and responsive calculator built with HTML, CSS, and JavaScript.*
+A clean, responsive calculator built using **HTML, CSS, and JavaScript**.
+
+🔗 **Live Demo:**  
+https://talalraheem30n-beep.github.io/simple-calculator/
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/Deployed-GitHub%20Pages-222222?style=for-the-badge&logo=github)
 
 </div>
 
 ---
 
-## ✨ About
+## 📖 About
 
-This is a simple calculator that I built **just for fun** using vanilla HTML, CSS, and JavaScript.
+This is a simple calculator I built **just for fun** using vanilla HTML, CSS, and JavaScript.
 
-It features a modern dark-themed interface, responsive design, keyboard shortcuts, and basic arithmetic operations—all contained within a single `index.html` file.
+The project features a clean dark-themed interface, responsive layout, keyboard support, and smooth user interactions while keeping everything contained in a single `index.html` file.
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
 - ➕ Addition
 - ➖ Subtraction
@@ -30,6 +34,8 @@ It features a modern dark-themed interface, responsive design, keyboard shortcut
 - 📱 Responsive design
 - 🎨 Modern dark UI
 - ⚠️ Division-by-zero protection
+- 🗑️ Delete and Clear functions
+- 💯 No external libraries or frameworks
 
 ---
 
@@ -44,7 +50,7 @@ It features a modern dark-themed interface, responsive design, keyboard shortcut
 ## 📂 Project Structure
 
 ```
-Simple-Calculator/
+simple-calculator/
 │
 ├── index.html
 └── README.md
@@ -52,23 +58,37 @@ Simple-Calculator/
 
 ---
 
-## ▶️ Getting Started
+## 🚀 Live Demo
 
-1. Clone the repository
+Try the calculator here:
+
+### 🌐 https://talalraheem30n-beep.github.io/simple-calculator/
+
+---
+
+## ▶️ Run Locally
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/talalraheem30n-beep/simple-calculator.git
 ```
 
-2. Open `index.html` in your browser.
+Then simply open:
 
-That's it! 🎉
+```
+index.html
+```
+
+in your preferred web browser.
+
+No installation or dependencies required.
 
 ---
 
 ## 📸 Preview
 
-> Add a screenshot of the calculator here.
+> Add a screenshot of your calculator here.
 
 Example:
 
@@ -76,7 +96,7 @@ Example:
 preview.png
 ```
 
-Then include:
+Then add:
 
 ```markdown
 ![Calculator Preview](preview.png)
@@ -84,16 +104,45 @@ Then include:
 
 ---
 
-## 💡 Why I Built This
+## 🎯 Highlights
 
-I created this project simply for fun while experimenting with front-end development and JavaScript.
+- Single-file implementation
+- Object-Oriented JavaScript
+- Event delegation
+- Keyboard shortcuts
+- Mobile-friendly layout
+- Lightweight and fast
+
+---
+
+## 💭 Why This Project?
+
+Sometimes it's fun to build something simple.
+
+This calculator was created as a personal side project to experiment with front-end development and create a clean, functional interface using only core web technologies.
+
+---
+
+## 🤝 Contributions
+
+Suggestions and improvements are always welcome.
+
+If you have ideas for new features or improvements, feel free to fork the repository and submit a pull request.
+
+---
+
+## ⭐ Support
+
+If you enjoyed this project, consider giving it a ⭐ on GitHub.
+
+It helps others discover the project and is greatly appreciated.
 
 ---
 
 <div align="center">
 
-⭐ If you like this project, feel free to give it a star!
+### Made with ❤️ by **Talal Raheem**
 
-Made with ❤️ by **Talal Raheem**
+Happy Coding! 🚀
 
 </div>
