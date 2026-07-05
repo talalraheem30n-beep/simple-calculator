@@ -85,25 +85,6 @@ in your preferred web browser.
 No installation or dependencies required.
 
 ---
-
-## 📸 Preview
-
-> Add a screenshot of your calculator here.
-
-Example:
-
-```
-preview.png
-```
-
-Then add:
-
-```markdown
-![Calculator Preview](preview.png)
-```
-
----
-
 ## 🎯 Highlights
 
 - Single-file implementation
